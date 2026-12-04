@@ -26,7 +26,7 @@ struct AboutView: View {
                 }
 
                 Section("版本与许可") {
-                    LabeledContent("版本", value: "0.1.0")
+                    LabeledContent("版本", value: "0.2.0")
                     LabeledContent("许可证", value: "MIT")
                     Text("本 App 以 MIT 许可证开源，版权归 OpenXPlay Companion contributors 所有。")
                         .font(.footnote).foregroundStyle(.secondary)

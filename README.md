@@ -8,10 +8,10 @@ Quick start upstream: <https://openxplay.org/quick-start>
 
 ## Features
 
-- **Connect** — relay host/IP + port (default 6975), a LAN reachability check, and recent relays saved on-device (tap to reuse, swipe to delete).
-- **Manage** — the relay admin page in an in-app `WKWebView`, with back / forward / reload / open-in-Safari.
-- **Guide** — offline summary: two routes (iPhone direct, beta / Relay), relay platforms (Android app / Linux devices), outputs (Web browser / Carlink, experimental / Cast, planned), and the 4 setup steps, with links to the quick start and every upstream repo.
-- **About** — what this app is and is not, credits, licence and trademark disclaimer.
+- **Home screen (v0.2.0)** — a 1:1 replica of the official OpenXPlay iPhone app's main interface: session id, AI答疑 / 反馈问题 / settings shortcuts, Wi-Fi status pill, FAQ ticker, the CarLife scheme card with 无线（旧版）/ 无线（新版）/ 有线 mode switch, connection status, the iPhone Bluetooth-audio tip card, and the bottom 停止 button.
+- **返回所有方案** — switch the scheme between CarLife, 浏览器 (Web) and Carlink.
+- **AI答疑** — offline guide: two routes (iPhone direct, beta / Relay), relay platforms (Android app / Linux devices), outputs (Web browser / Carlink, experimental / Cast, planned), and the 4 setup steps, with links to the quick start and every upstream repo.
+- **Relay admin** — the relay's 6975 web admin page in an in-app `WKWebView`, with back / forward / reload / open-in-Safari (relay address entry and reachability check are kept in the Connect screen).
 
 ## What it is NOT
 
@@ -36,7 +36,7 @@ xcodebuild -project OpenXPlayCompanion.xcodeproj -scheme OpenXPlayCompanion \
 
 ## Get the unsigned IPA from GitHub Actions
 
-Push to `main` (or run the workflow manually) and the **Build unsigned IPA** workflow on `macos-14` builds with code signing disabled and uploads an artifact named `openxplay-companion-unsigned-ipa` containing `OpenXPlayCompanion-unsigned.ipa`.
+Push to `main` (or run the workflow manually) and the **Build unsigned IPA** workflow on `macos-latest` builds with code signing disabled and uploads an artifact named `openxplay-companion-unsigned-ipa` containing `OpenXPlayCompanion-unsigned.ipa`.
 
 ## Signing note
 
@@ -72,10 +72,10 @@ CarPlay is a trademark of Apple Inc. This independent project is not affiliated 
 
 ## 功能
 
-- **连接**：填中继 IP/主机名和端口（默认 6975）、一键检查可达性、最近用过的中继保存在本机（点按复用、滑动删除）。
-- **管理**：在 App 内用 WKWebView 打开中继管理页，带后退 / 前进 / 刷新 / 用 Safari 打开。
-- **指南**：离线说明两条路线（iPhone 直连 Beta / 中继）、中继平台（Android 应用 / Linux 小设备）、输出方式（Web 浏览器 / Carlink 实验中 / 投屏规划中）和 4 步设置流程，并附快速开始与各上游仓库链接。
-- **关于**：本 App 是什么、不是什么，上游致谢、许可证与商标声明。
+- **主界面（v0.2.0）**：一比一复刻官方 OpenXPlay iPhone App 的主界面：左上角会话 ID、AI答疑 / 反馈问题 / 设置入口、Wi-Fi 状态胶囊、常见问题条、CarLife 方案大卡片（无线（旧版）/ 无线（新版）/ 有线切换）、连接状态、iPhone 蓝牙音源提示卡，以及底部「停止」按钮。
+- **返回所有方案**：在 CarLife、浏览器（Web）、Carlink 之间切换方案。
+- **AI答疑**：离线说明两条路线（iPhone 直连 Beta / 中继）、中继平台（Android 应用 / Linux 小设备）、输出方式（Web 浏览器 / Carlink 实验中 / 投屏规划中）和 4 步设置流程，并附快速开始与各上游仓库链接。
+- **中继管理**：在 App 内用 WKWebView 打开中继 6975 管理页，带后退 / 前进 / 刷新 / 用 Safari 打开。
 
 ## 它不是什么
 
@@ -91,7 +91,7 @@ CarPlay is a trademark of Apple Inc. This independent project is not affiliated 
 
 ## 从 GitHub Actions 拿未签名 IPA
 
-推送到 `main`（或手动运行）后，**Build unsigned IPA** 工作流会在 macos-14 上以关闭签名的方式构建，并上传名为 `openxplay-companion-unsigned-ipa` 的 artifact，里面是 `OpenXPlayCompanion-unsigned.ipa`。
+推送到 `main`（或手动运行）后，**Build unsigned IPA** 工作流会在 macos-latest 上以关闭签名的方式构建，并上传名为 `openxplay-companion-unsigned-ipa` 的 artifact，里面是 `OpenXPlayCompanion-unsigned.ipa`。
 
 ## 签名说明
 

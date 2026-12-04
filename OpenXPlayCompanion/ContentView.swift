@@ -119,13 +119,13 @@ struct ContentView: View {
         .onAppear {
             LogStore.shared.log("App 启动：方案 \(scheme.rawValue)，模式 \(mode.rawValue)，等待车机连接")
         }
-        .onChange(of: mode) { _, newValue in
+        .onChange(of: mode) { newValue in
             LogStore.shared.log("切换连接模式：\(newValue.rawValue)")
         }
-        .onChange(of: scheme) { _, newValue in
+        .onChange(of: scheme) { newValue in
             LogStore.shared.log("切换方案：\(newValue.rawValue)")
         }
-        .onChange(of: isRunning) { _, newValue in
+        .onChange(of: isRunning) { newValue in
             LogStore.shared.log(newValue ? "开始等待车机连接（\(scheme.rawValue) / \(mode.rawValue)）" : "用户停止了连接等待")
         }
     }

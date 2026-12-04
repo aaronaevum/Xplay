@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 // MARK: - Design tokens sampled from the official OpenXPlay iPhone app (v0.2.0) screenshot
 
@@ -110,10 +111,22 @@ struct ContentView: View {
             case .about:
                 AboutView()
             case .feedback:
-                FeedbackView()
+                FeedbackView(scheme: scheme.rawValue, mode: mode.rawValue)
             case .schemes:
                 SchemesView(selected: $scheme)
             }
+        }
+        .onAppear {
+            LogStore.shared.log("App 启动：方案 \(scheme.rawValue)，模式 \(mode.rawValue)，等待车机连接")
+        }
+        .onChange(of: mode) { _, newValue in
+            LogStore.shared.log("切换连接模式：\(newValue.rawValue)")
+        }
+        .onChange(of: scheme) { _, newValue in
+            LogStore.shared.log("切换方案：\(newValue.rawValue)")
+        }
+        .onChange(of: isRunning) { _, newValue in
+            LogStore.shared.log(newValue ? "开始等待车机连接（\(scheme.rawValue) / \(mode.rawValue)）" : "用户停止了连接等待")
         }
     }
 
@@ -377,16 +390,56 @@ private struct SchemesView: View {
 }
 
 private struct FeedbackView: View {
+    let scheme: String
+    let mode: String
+
     @Environment(\.dismiss) private var dismiss
+    @ObservedObject private var logStore = LogStore.shared
+    @State private var copied = false
 
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    Link("在 GitHub 仓库提交 Issue",
-                         destination: URL(string: "https://github.com/aaronaevum/openxplay-ios/issues")!)
+                    Link(destination: logStore.issueURL(scheme: scheme, mode: mode)) {
+                        Label("把连接日志发到仓库（AI 修复）", systemImage: "waveform.path.ecg")
+                    }
+                    Button {
+                        UIPasteboard.general.string = logStore.plainText
+                        copied = true
+                    } label: {
+                        Label(copied ? "已复制" : "复制日志", systemImage: "doc.on.doc")
+                    }
+                    if !logStore.entries.isEmpty {
+                        Button(role: .destructive) {
+                            logStore.clear()
+                        } label: {
+                            Label("清空日志", systemImage: "trash")
+                        }
+                    }
                 } header: {
-                    Text("反馈问题")
+                    Text("CarLife 连接出问题？")
+                } footer: {
+                    Text("App 会把你的操作和等待过程记成本地日志。连接出问题时点上面第一项，日志会自动填进仓库的 Issue 里，维护方（AI）会据此诊断修复。日志只存在这台手机上，不点发送不会上传。")
+                }
+
+                Section("最近日志") {
+                    if logStore.entries.isEmpty {
+                        Text("暂无日志").foregroundStyle(.secondary)
+                    } else {
+                        ForEach(Array(logStore.entries.suffix(30).enumerated()), id: \.offset) { _, line in
+                            Text(line)
+                                .font(.system(size: 12, design: .monospaced))
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+
+                Section {
+                    Link("在 GitHub 仓库提交其他 Issue",
+                         destination: URL(string: "https://github.com/aaronaevum/Xplay/issues")!)
+                } header: {
+                    Text("其他反馈")
                 } footer: {
                     Text("请附上你的车型、车机系统和复现步骤，不要附带任何账号、密码或密钥。")
                 }

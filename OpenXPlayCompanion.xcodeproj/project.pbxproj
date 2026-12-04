@@ -10,6 +10,7 @@
 		AA1000000000000000000001 /* OpenXPlayCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */; };
 		AA1000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000002 /* ContentView.swift */; };
 		AA1000000000000000000003 /* RelayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000003 /* RelayStore.swift */; };
+		AA1000000000000000000010 /* LogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA200000000000000000000C /* LogStore.swift */; };
 		AA1000000000000000000004 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000004 /* ConnectView.swift */; };
 		AA1000000000000000000005 /* ManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000005 /* ManageView.swift */; };
 		AA1000000000000000000006 /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000006 /* GuideView.swift */; };
@@ -22,6 +23,7 @@
 		AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenXPlayCompanionApp.swift; sourceTree = "<group>"; };
 		AA2000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA2000000000000000000003 /* RelayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayStore.swift; sourceTree = "<group>"; };
+		AA200000000000000000000C /* LogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogStore.swift; sourceTree = "<group>"; };
 		AA2000000000000000000004 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
 		AA2000000000000000000005 /* ManageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageView.swift; sourceTree = "<group>"; };
 		AA2000000000000000000006 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
@@ -57,6 +59,7 @@
 				AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */,
 				AA2000000000000000000002 /* ContentView.swift */,
 				AA2000000000000000000003 /* RelayStore.swift */,
+				AA200000000000000000000C /* LogStore.swift */,
 				AA2000000000000000000004 /* ConnectView.swift */,
 				AA2000000000000000000005 /* ManageView.swift */,
 				AA2000000000000000000006 /* GuideView.swift */,
@@ -150,6 +153,7 @@
 				AA1000000000000000000001 /* OpenXPlayCompanionApp.swift in Sources */,
 				AA1000000000000000000002 /* ContentView.swift in Sources */,
 				AA1000000000000000000003 /* RelayStore.swift in Sources */,
+				AA1000000000000000000010 /* LogStore.swift in Sources */,
 				AA1000000000000000000004 /* ConnectView.swift in Sources */,
 				AA1000000000000000000005 /* ManageView.swift in Sources */,
 				AA1000000000000000000006 /* GuideView.swift in Sources */,
@@ -194,7 +198,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OpenXPlayCompanion/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -202,7 +206,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.2.3;
+				MARKETING_VERSION = 0.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = cc.aaronlx.openxplaycompanion;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES = YES;
@@ -217,7 +221,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OpenXPlayCompanion/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -225,7 +229,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.2.3;
+				MARKETING_VERSION = 0.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = cc.aaronlx.openxplaycompanion;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES = YES;

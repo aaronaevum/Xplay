@@ -12,6 +12,7 @@ Quick start upstream: <https://openxplay.org/quick-start>
 - **返回所有方案** — switch the scheme between CarLife, 浏览器 (Web) and Carlink.
 - **AI答疑** — offline guide: two routes (iPhone direct, beta / Relay), relay platforms (Android app / Linux devices), outputs (Web browser / Carlink, experimental / Cast, planned), and the 4 setup steps, with links to the quick start and every upstream repo.
 - **Relay admin** — the relay's 6975 web admin page in an in-app `WKWebView`, with back / forward / reload / open-in-Safari (relay address entry and reachability check are kept in the Connect screen).
+- **Connection log sharing (v0.3.0)** — the app keeps a local log of launches, scheme/mode switches and start/stop events. If a CarLife connection misbehaves, 反馈问题 → “把连接日志发到仓库（AI 修复）” opens a prefilled issue in this repo carrying the log, for AI-assisted diagnosis and repair. The log never leaves the phone unless the user taps that button.
 
 ## What it is NOT
 

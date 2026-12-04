@@ -35,15 +35,15 @@ jobs:
             exit 1
           fi
           echo "Packaging $APP_PATH"
-          rm -rf Payload OpenXPlayCompanion-unsigned.ipa
+          rm -rf Payload Xplay.ipa
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
-          zip -r OpenXPlayCompanion-unsigned.ipa Payload
-          ls -lh OpenXPlayCompanion-unsigned.ipa
+          zip -r Xplay.ipa Payload
+          ls -lh Xplay.ipa
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: openxplay-companion-unsigned-ipa
-          path: OpenXPlayCompanion-unsigned.ipa
+          name: xplay-ipa
+          path: Xplay.ipa
           if-no-files-found: error

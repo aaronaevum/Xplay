@@ -177,7 +177,7 @@ struct ContentView: View {
                 Text("•").foregroundStyle(OXP.grayText).fixedSize()
                 Text("怎么使用手机流量？").foregroundStyle(.black).fixedSize()
                 Text("•").foregroundStyle(OXP.grayText).fixedSize()
-                Text("特其他品牌能用吗？").foregroundStyle(.black).fixedSize()
+                Text("特其他品牌能用吗？").foregroundStyle(.black)
             }
             .font(.system(size: 17, weight: .medium))
             .lineLimit(1)

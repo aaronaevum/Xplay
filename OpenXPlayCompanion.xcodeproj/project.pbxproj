@@ -1,0 +1,261 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000000000000000000001 /* OpenXPlayCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */; };
+		AA1000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000002 /* ContentView.swift */; };
+		AA1000000000000000000003 /* RelayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000003 /* RelayStore.swift */; };
+		AA1000000000000000000004 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000004 /* ConnectView.swift */; };
+		AA1000000000000000000005 /* ManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000005 /* ManageView.swift */; };
+		AA1000000000000000000006 /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000006 /* GuideView.swift */; };
+		AA1000000000000000000007 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000007 /* AboutView.swift */; };
+		AA1000000000000000000008 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000008 /* Assets.xcassets */; };
+		AA1000000000000000000009 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA2000000000000000000009 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenXPlayCompanionApp.swift; sourceTree = "<group>"; };
+		AA2000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA2000000000000000000003 /* RelayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayStore.swift; sourceTree = "<group>"; };
+		AA2000000000000000000004 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		AA2000000000000000000005 /* ManageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageView.swift; sourceTree = "<group>"; };
+		AA2000000000000000000006 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
+		AA2000000000000000000007 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		AA2000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA2000000000000000000009 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AA200000000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA200000000000000000000B /* OpenXPlayCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenXPlayCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA3000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA4000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AA4000000000000000000002 /* OpenXPlayCompanion */,
+				AA4000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA4000000000000000000002 /* OpenXPlayCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000000000000000000001 /* OpenXPlayCompanionApp.swift */,
+				AA2000000000000000000002 /* ContentView.swift */,
+				AA2000000000000000000003 /* RelayStore.swift */,
+				AA2000000000000000000004 /* ConnectView.swift */,
+				AA2000000000000000000005 /* ManageView.swift */,
+				AA2000000000000000000006 /* GuideView.swift */,
+				AA2000000000000000000007 /* AboutView.swift */,
+				AA2000000000000000000008 /* Assets.xcassets */,
+				AA2000000000000000000009 /* LaunchScreen.storyboard */,
+				AA200000000000000000000A /* Info.plist */,
+			);
+			path = OpenXPlayCompanion;
+			sourceTree = "<group>";
+		};
+		AA4000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA200000000000000000000B /* OpenXPlayCompanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA5000000000000000000001 /* OpenXPlayCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7000000000000000000002 /* Build configuration list for PBXNativeTarget "OpenXPlayCompanion" */;
+			buildPhases = (
+				AA3000000000000000000002 /* Sources */,
+				AA3000000000000000000001 /* Frameworks */,
+				AA3000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenXPlayCompanion;
+			productName = OpenXPlayCompanion;
+			productReference = AA200000000000000000000B /* OpenXPlayCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA6000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA5000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA7000000000000000000001 /* Build configuration list for PBXProject "OpenXPlayCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = AA4000000000000000000001;
+			productRefGroup = AA4000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA5000000000000000000001 /* OpenXPlayCompanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA3000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000000000000000000008 /* Assets.xcassets in Resources */,
+				AA1000000000000000000009 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA3000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000000000000000000001 /* OpenXPlayCompanionApp.swift in Sources */,
+				AA1000000000000000000002 /* ContentView.swift in Sources */,
+				AA1000000000000000000003 /* RelayStore.swift in Sources */,
+				AA1000000000000000000004 /* ConnectView.swift in Sources */,
+				AA1000000000000000000005 /* ManageView.swift in Sources */,
+				AA1000000000000000000006 /* GuideView.swift in Sources */,
+				AA1000000000000000000007 /* AboutView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA8000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA8000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA8000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenXPlayCompanion/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cc.aaronlx.openxplaycompanion;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA8000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenXPlayCompanion/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cc.aaronlx.openxplaycompanion;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA7000000000000000000001 /* Build configuration list for PBXProject "OpenXPlayCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA8000000000000000000001 /* Debug */,
+				AA8000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7000000000000000000002 /* Build configuration list for PBXNativeTarget "OpenXPlayCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA8000000000000000000003 /* Debug */,
+				AA8000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA6000000000000000000001 /* Project object */;
+}

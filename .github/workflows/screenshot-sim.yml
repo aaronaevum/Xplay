@@ -1,0 +1,55 @@
+name: Screenshot on simulator
+
+on:
+  workflow_dispatch:
+
+jobs:
+  screenshot:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build for simulator (unsigned)
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project OpenXPlayCompanion.xcodeproj \
+            -scheme OpenXPlayCompanion \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            -derivedDataPath build/dd-sim \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: Boot simulator, install, launch, screenshot
+        run: |
+          set -euo pipefail
+          APP_PATH="$(find build/dd-sim/Build/Products/Debug-iphonesimulator -maxdepth 1 -name '*.app' -type d | head -n 1)"
+          if [ -z "$APP_PATH" ]; then
+            echo "No simulator .app found" >&2
+            exit 1
+          fi
+          echo "App: $APP_PATH"
+          DEVICE_ID="$(xcrun simctl list devices available | grep -E 'iPhone 16' | head -n 1 | sed -E 's/.*\(([0-9A-Fa-f-]{36})\).*/\1/' || true)"
+          if [ -z "${DEVICE_ID:-}" ]; then
+            RUNTIME="$(xcrun simctl list runtimes | grep -E 'iOS' | tail -n 1 | sed -E 's/.*(com\.apple\.CoreSimulator\.SimRuntime\.iOS[^ ]*).*/\1/')"
+            DEVTYPE="$(xcrun simctl list devicetypes | grep -E 'iPhone 16$|iPhone 16 ' | head -n 1 | sed -E 's/.*\(([a-zA-Z0-9.-]+)\)$/\1/')"
+            DEVICE_ID="$(xcrun simctl create shotsim "$DEVTYPE" "$RUNTIME")"
+          fi
+          echo "Device: $DEVICE_ID"
+          xcrun simctl boot "$DEVICE_ID" || true
+          xcrun simctl bootstatus "$DEVICE_ID" -b
+          xcrun simctl install booted "$APP_PATH"
+          xcrun simctl launch booted cc.aaronlx.openxplaycompanion
+          sleep 3
+          xcrun simctl io booted screenshot OpenXPlayCompanion-main.png
+          ls -lh OpenXPlayCompanion-main.png
+
+      - name: Upload screenshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: openxplay-companion-screenshots
+          path: OpenXPlayCompanion-main.png
+          if-no-files-found: error

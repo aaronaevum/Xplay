@@ -5,7 +5,7 @@ struct AboutView: View {
         NavigationStack {
             List {
                 Section("这个 App 是什么") {
-                    Text("OpenXPlay Companion 是一个独立的、非官方的辅助 App：帮你填写中继地址、检查局域网连通性，并在 App 内打开中继的 6975 网页管理页。指南内容离线内置，随时可查。")
+                    Text("Xplay 是一个独立的、非官方的辅助 App：帮你填写中继地址、检查局域网连通性，并在 App 内打开中继的 6975 网页管理页。指南内容离线内置，随时可查。")
                 }
 
                 Section("它不是什么") {
@@ -28,7 +28,7 @@ struct AboutView: View {
                 Section("版本与许可") {
                     LabeledContent("版本", value: "0.2.0")
                     LabeledContent("许可证", value: "MIT")
-                    Text("本 App 以 MIT 许可证开源，版权归 OpenXPlay Companion contributors 所有。")
+                    Text("本 App 以 MIT 许可证开源，版权归 Xplay contributors 所有。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
 

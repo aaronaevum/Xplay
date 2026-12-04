@@ -1,4 +1,4 @@
-# OpenXPlay Companion
+# Xplay
 
 An independent, unofficial iOS companion app for [OpenXPlay](https://github.com/OpenXPlay/OpenXPlay) — the project that brings CarPlay to Android head units that can't install apps, by showing CarPlay through software the head unit already has.
 
@@ -56,13 +56,13 @@ Based on the documented architecture of the OpenXPlay project:
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Copyright (c) OpenXPlay Companion contributors.
+MIT — see [LICENSE](LICENSE). Copyright (c) Xplay contributors.
 
 CarPlay is a trademark of Apple Inc. This independent project is not affiliated with, endorsed or certified by Apple Inc. or by the OpenXPlay project.
 
 ---
 
-# OpenXPlay Companion（简体中文）
+# Xplay（简体中文）
 
 一个独立的、非官方的 iOS 辅助 App，配合 [OpenXPlay](https://github.com/OpenXPlay/OpenXPlay) 使用——OpenXPlay 让无法安装应用的安卓车机通过车机自带的软件用上 CarPlay。
 
@@ -99,6 +99,6 @@ CI 产出的 IPA 是**未签名**的，安装前必须自己签名：用你自�
 
 ## 许可与商标
 
-MIT 许可证，见 [LICENSE](LICENSE)，版权归 OpenXPlay Companion contributors 所有。
+MIT 许可证，见 [LICENSE](LICENSE)，版权归 Xplay contributors 所有。
 
 CarPlay 是 Apple Inc. 的商标。本项目是独立项目，与 Apple 及 OpenXPlay 项目均无隶属、背书或认证关系。

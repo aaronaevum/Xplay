@@ -141,7 +141,7 @@ struct ContentView: View {
 
     private var title: some View {
         HStack {
-            Text("OpenXPlay")
+            Text("Xplay")
                 .font(.system(size: 48, weight: .bold))
                 .foregroundStyle(.black)
             Spacer()

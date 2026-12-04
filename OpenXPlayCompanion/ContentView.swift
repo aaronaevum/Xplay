@@ -173,11 +173,11 @@ struct ContentView: View {
                 Image(systemName: "questionmark.circle")
                     .font(.system(size: 20))
                     .foregroundStyle(OXP.green)
-                Text("问？").foregroundStyle(.black)
-                Text("•").foregroundStyle(OXP.grayText)
-                Text("怎么使用手机流量？").foregroundStyle(.black)
-                Text("•").foregroundStyle(OXP.grayText)
-                Text("特其他品牌能用吗？").foregroundStyle(.black)
+                Text("问？").foregroundStyle(.black).fixedSize()
+                Text("•").foregroundStyle(OXP.grayText).fixedSize()
+                Text("怎么使用手机流量？").foregroundStyle(.black).fixedSize()
+                Text("•").foregroundStyle(OXP.grayText).fixedSize()
+                Text("特其他品牌能用吗？").foregroundStyle(.black).fixedSize()
             }
             .font(.system(size: 17, weight: .medium))
             .lineLimit(1)
@@ -233,14 +233,13 @@ struct ContentView: View {
             segmentedControl
                 .padding(.top, 16)
 
-            HStack {
-                Text(mode.note)
-                    .font(.system(size: 15))
-                    .foregroundStyle(OXP.grayText)
-                    .lineSpacing(4)
-                Spacer()
-            }
-            .padding(.top, 14)
+            Text(mode.note)
+                .font(.system(size: 15))
+                .foregroundStyle(OXP.grayText)
+                .lineSpacing(4)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.top, 14)
 
             HStack(spacing: 10) {
                 if isRunning {

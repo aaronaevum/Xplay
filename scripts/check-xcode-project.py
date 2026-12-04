@@ -129,7 +129,7 @@ def main():
         "IPHONEOS_DEPLOYMENT_TARGET = 16.0;",
         "INFOPLIST_FILE = OpenXPlayCompanion/Info.plist;",
         "GENERATE_INFOPLIST_FILE = NO;",
-        "MARKETING_VERSION = 0.2.1;",
+        "MARKETING_VERSION = 0.2.2;",
     ):
         if needle not in text:
             fail(f"missing build setting in pbxproj: {needle}")

@@ -147,6 +147,10 @@ def main():
             fail("Info.plist NSAppTransportSecurity.NSAllowsLocalNetworking != true")
         if info.get("UILaunchStoryboardName") != "LaunchScreen":
             fail("Info.plist UILaunchStoryboardName != LaunchScreen")
+        if info.get("CFBundleShortVersionString") != "$(MARKETING_VERSION)":
+            fail("Info.plist CFBundleShortVersionString must be $(MARKETING_VERSION), not a hard-coded version")
+        if info.get("CFBundleVersion") != "$(CURRENT_PROJECT_VERSION)":
+            fail("Info.plist CFBundleVersion must be $(CURRENT_PROJECT_VERSION), not a hard-coded build number")
         notes.append("ok: Info.plist parses, required keys present")
     except Exception as e:  # noqa: BLE001
         fail(f"Info.plist failed to parse: {e}")

@@ -12,13 +12,14 @@ struct GuideView: View {
                 Section("中继平台") {
                     Label("Android 应用：在一台 Android 设备上运行中继 App。", systemImage: "smartphone")
                     Label("Linux 小设备：例如 UFI003 这类随身设备，刷入/运行 Linux 中继。", systemImage: "cpu")
-                    Text("两种平台提供同一个网页管理页（6975 端口），用来做 Wi-Fi 设置、iPhone 配对、输出选择和 Carlink 配对。")
+                    Text("两种平台提供同一个网页管理页（6975 端口），用来做 Wi-Fi 设置、iPhone 配对、输出选择和 MyLink 配对。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
 
                 Section("输出方式（Stream）") {
                     Label("Web：车机自带浏览器打开输出页（H.264 / WebSocket / WebCodecs）。", systemImage: "globe")
-                    Label("Carlink：实验中。", systemImage: "car")
+                    Label("MyLink：OpenXPlay 自有连接方式，借车机自带的 CarLink 类互联功能走 Wi-Fi，实验中。", systemImage: "car")
+                    Label("MyLife：OpenXPlay 自有连接方式，借车机自带的 CarLife 功能连接。", systemImage: "car.fill")
                     Label("投屏 / DLNA：规划中，尚未可用。", systemImage: "tv")
                 }
 
@@ -26,7 +27,7 @@ struct GuideView: View {
                     StepRow(number: 1, text: "给中继供电并让它联网（或先连它的热点做初始设置）。")
                     StepRow(number: 2, text: "让 iPhone 和中继连到同一个 Wi-Fi。")
                     StepRow(number: 3, text: "在本 App「连接」页填中继地址，打开 6975 管理页，完成 Wi-Fi 设置与 iPhone 配对。")
-                    StepRow(number: 4, text: "在车机浏览器打开 Web 输出页，或按管理页提示用 Carlink 打开输出。")
+                    StepRow(number: 4, text: "在车机浏览器打开 Web 输出页，或按管理页提示用 MyLink 打开输出。")
                 }
 
                 Section("链接") {
@@ -82,7 +83,7 @@ struct UpstreamRepo: Identifiable {
     static let all: [UpstreamRepo] = [
         .init(name: "OpenXPlay", detail: "主仓库：总览与方案说明", path: "OpenXPlay/OpenXPlay"),
         .init(name: "OpenXPlay-Relay", detail: "中继：Android 应用与 Linux 中继", path: "OpenXPlay/OpenXPlay-Relay"),
-        .init(name: "OpenXPlay-Stream", detail: "输出：浏览器 / Carlink / 投屏", path: "OpenXPlay/OpenXPlay-Stream"),
+        .init(name: "OpenXPlay-Stream", detail: "输出：浏览器 / MyLink / 投屏", path: "OpenXPlay/OpenXPlay-Stream"),
         .init(name: "OpenXPlay-Hardware", detail: "硬件：中继设备支持文件", path: "OpenXPlay/OpenXPlay-Hardware"),
         .init(name: "OpenXPlay-Flasher", detail: "刷机工具：给设备安装中继", path: "OpenXPlay/OpenXPlay-Flasher"),
         .init(name: "OpenXPlay-Web-Plugins", detail: "Web 接收端插件", path: "OpenXPlay/OpenXPlay-Web-Plugins"),
